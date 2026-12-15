@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f7f1">
+<meta name="description" content="Find shared working hours anywhere in the world, compare time zones and save a meeting to your calendar.">
+<title>Overlap Clock · Find shared working hours</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="src/styles.css">
+<script type="module" src="src/app.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap nav">
+    <a href="./" class="brand"><img src="favicon.svg" width="39" height="39" alt="">Overlap Clock</a>
+    <div class="actions">
+      <span class="live"><span></span><time id="live"></time> UTC</span>
+      <button id="help" class="link">How it works</button>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="intro">
+    <div>
+      <h1>Find your <em>overlap.</em></h1>
+      <p>Plan a meeting across time zones while everyone is on the clock.</p>
+    </div>
+    <div class="orbit" aria-hidden="true">
+      <div class="sun"></div>
+      <div class="world"></div>
+      <div class="ring"></div>
+    </div>
+  </section>
+  <noscript>Please enable JavaScript to compare local times.</noscript>
+  <div id="notice" role="status" hidden></div>
+  <section class="planner" aria-label="Meeting planner">
+    <div class="controls">
+      <div class="date-group">
+        <label class="label" for="day">Meeting date</label>
+        <div class="date-picker">
+          <button id="prev" title="Previous day" aria-label="Previous day">‹</button>
+          <input id="day" type="date" min="2000-01-01" max="2099-12-31">
+          <button id="next" title="Next day" aria-label="Next day">›</button>
+        </div>
+      </div>
+      <label><span class="label" id="anchor-label">Start time</span><select id="start"></select></label>
+      <label><span class="label">Duration</span>
+        <select id="duration"><option value="15">15 min</option><option value="30" selected>30 min</option><option value="45">45 min</option><option value="60">1 hour</option><option value="90">1 hr 30 min</option><option value="120">2 hours</option></select>
+      </label>
+      <button id="add" class="primary"><span aria-hidden="true">＋</span> Add city</button>
+    </div>
+    <div class="legend">
+      <span id="anchor"></span>
+      <div class="keys"><span class="work">Work</span><span class="free">Off</span><span class="night">Night</span><span class="picked">Meeting</span></div>
+    </div>
+    <div class="scroll" id="scroll" aria-label="City timelines" role="region">
+      <div class="board" id="board"></div>
+    </div>
+    <div class="suggest">
+      <div class="matches"><h2 id="ranking">Shared hours</h2><p id="match-note"></p></div>
+      <div id="suggestions" class="picks"></div>
+    </div>
+  </section>
+  <section class="plan" aria-label="Meeting details">
+    <div class="details">
+      <div class="label" id="summary-title">Meeting summary</div>
+      <h2 id="summary"></h2>
+      <p id="availability" role="status"></p>
+    </div>
+    <div class="out">
+      <label for="title" class="label">Meeting title</label>
+      <input type="text" id="title" placeholder="Team meeting" maxlength="120">
+    </div>
+    <div class="actions">
+      <button class="ghost" id="copy">Copy summary</button>
+      <button class="download" id="download">Save .ics <span aria-hidden="true">↓</span></button>
+    </div>
+    <textarea aria-label="Meeting summary to copy" id="manual" readonly hidden rows="6"></textarea>
+  </section>
+</main>
+<footer class="wrap"><span>Time zones from this device · All days use the same work hours</span><a href="https://github.com/AhhcilShh/overlap-clock">GitHub ↗</a></footer>
+<dialog id="dialog" aria-labelledby="heading">
+  <div class="dialog-head"><h2 id="heading"></h2><button aria-label="Close" id="close">×</button></div>
+  <div id="content"></div>
+</dialog>
+</body>
+</html>

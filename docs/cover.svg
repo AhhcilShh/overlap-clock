@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 328" width="1100" height="328" role="img" aria-labelledby="title">
+  <title id="title">Overlap Clock. The same moment in Jakarta, Singapore and Tokyo.</title>
+  <rect width="1100" height="328" rx="22" fill="#153b35"/>
+  <g fill="#faf7de" font-family="Arial, sans-serif">
+    <text x="51" y="83" fill="#ffa76d" font-family="monospace" font-size="15" letter-spacing="3">MEETING PLANNER</text>
+    <text x="47" y="168" font-weight="700" font-size="80" letter-spacing="-4">Overlap</text>
+    <text x="47" y="242" font-style="italic" font-size="87" font-family="Georgia, serif" letter-spacing="-3">Clock</text>
+    <g fill="none" stroke="#c0e8d4" stroke-width="2" opacity=".14">
+      <circle cx="675" cy="164" r="251"/><circle cx="849" cy="164" r="251"/>
+      <circle cx="773" cy="164" r="275"/>
+    </g>
+    <g fill="#f9f6e8">
+      <rect x="498" y="40" width="516" height="73" rx="15"/>
+      <rect x="498" y="128" width="516" height="73" rx="15" fill="#ff9c65"/>
+      <rect x="498" y="216" width="516" height="73" rx="15"/>
+    </g>
+    <g stroke="#153b35" stroke-width="2.7" stroke-linecap="round" fill="none">
+      <circle cx="545" cy="77" r="19"/><path d="M545 63V77L534 83"/>
+      <circle cx="545" cy="165" r="19"/><path d="M545 151V165H532"/>
+      <circle cx="545" cy="253" r="19"/><path d="M545 239V253L534 247"/>
+    </g>
+    <g fill="#153b35" font-size="26" font-weight="600">
+      <text x="589" y="86">Jakarta</text><text x="589" y="174">Singapore</text><text x="589" y="262">Tokyo</text>
+      <g text-anchor="end" font-family="monospace" font-size="29">
+        <text x="983" y="86">08:00</text><text x="983" y="174">09:00</text><text x="983" y="262">10:00</text>
+      </g>
+    </g>
+  </g>
+</svg>
